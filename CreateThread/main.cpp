@@ -15,7 +15,7 @@ HANDLE WINAPI CreateThread(
 //线程入口函数
 DWORD WINAPI ThreadProc(LPVOID lpThreadParameter)
 {
-    printf("线程启动了，我收到了你传的参数了:%s\n", (const char*)lpThreadParameter);)
+    printf("线程启动了，我收到了你传的参数了:%s\n", (const char*)lpThreadParameter);
 
     return 0;
 }
