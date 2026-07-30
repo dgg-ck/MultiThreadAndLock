@@ -28,6 +28,9 @@ int main()
 
     CreateThread(NULL, 0, (LPTHREAD_START_ROUTINE)ThreadProc, (LPVOID)"hello,dgg", 0, &ThreadID);
 
+
+    printf("Ïß³ÌID:%d", ThreadID);
+
     Sleep(2000);
 
 	return 0;
